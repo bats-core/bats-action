@@ -145,3 +145,10 @@ Please report any issue.
 | file-installed   | True/False if bats-file has been installed     |
 | lib-path         | Bats lib path to use to load the libraries     |
 | tmp-path         | Temporary path with each library tests         |
+
+## Credits
+
+Originally created as [setup-bats-libs][] by [@brokenpip3][brokenpip3].
+
+[setup-bats-libs]: https://github.com/brokenpip3/setup-bats-libs
+[brokenpip3]: https://github.com/brokenpip3
